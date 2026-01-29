@@ -1,0 +1,11 @@
+{
+  "model": "xgboost",
+  "features": {
+    "Recency": 30,
+    "Frequency": 5,
+    "Monetary": 1200000,
+    "freq_recent": 3,
+    "freq_past": 1,
+    "freq_trend": 2
+  }
+}
